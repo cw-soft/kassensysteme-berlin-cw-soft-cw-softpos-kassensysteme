@@ -1,4 +1,4 @@
-Kassensystem für Blumenladen &amp; Floristik      [Zum Inhalt springen](https://www.cw-softpos.de/blumenladen#wrap)   [ ![cw-softpos.de](https://www.cw-softpos.de/web/image/website/1/logo/cw-softpos.de?unique=5d412c1) ](https://www.cw-softpos.de/)- [ Startseite ](https://www.cw-softpos.de/)
+Kassensystem für Blumenladen &amp; Floristik      [Zum Inhalt springen](https://www.cw-softpos.de/blumenladen#wrap)   [ ![cw-softpos.de](https://www.cw-softpos.de/web/image/website/1/logo/cw-softpos.de?unique=04892f2) ](https://www.cw-softpos.de/)- [ Startseite ](https://www.cw-softpos.de/)
 - [ Das Konzept ](https://www.cw-softpos.de/das-konzept)
 - [ Branchen ](https://www.cw-softpos.de/blumenladen) #### handel/Retail![Einzelhandelskasse](https://www.cw-softpos.de/web/image/1318-bb737c7b/handel.webp?access_token=9e1a73c6-cc04-47a6-94df-202f7cde61c0)
     
@@ -30,18 +30,18 @@ Kassensystem für Blumenladen &amp; Floristik      [Zum Inhalt springen](https:/
     
      
     
-      [Kassenzubehör](https://www.cw-softpos.de/zubehoer) [Erweiterungen](https://www.cw-softpos.de/kontakt) [ERP-Lösungen](https://www.cw-softpos.de/erp) [Hotel-PMS Lösungen](https://www.cw-softpos.de/kontakt)
+      [Kassenzubehör](https://www.cw-softpos.de/zubehoer) [ERP-Lösungen](https://www.cw-softpos.de/erp)
 - [ Konfigurator ](https://www.cw-softpos.de/konfigurator2)
 - [ FAQ ](https://www.cw-softpos.de/faq)
 - [ Kontakt ](https://www.cw-softpos.de/kontakt)
 - [ AGB ](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen)
 - [ Impressum ](https://www.cw-softpos.de/impressum)
  
-- [  +49 (0) 30 429 18 82](tel:+49(0)304291882)
+- [  +49 30 4291882](tel:+49304291882)
  
  
 
-   [ ![cw-softpos.de](https://www.cw-softpos.de/web/image/website/1/logo/cw-softpos.de?unique=5d412c1) ](https://www.cw-softpos.de/)- 
+   [ ![cw-softpos.de](https://www.cw-softpos.de/web/image/website/1/logo/cw-softpos.de?unique=04892f2) ](https://www.cw-softpos.de/)- 
  
   
 
@@ -54,7 +54,7 @@ Kassensystem für Blumenladen &amp; Floristik      [Zum Inhalt springen](https:/
 - [ AGB ](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen)
 - [ Impressum ](https://www.cw-softpos.de/impressum)
  
-- [  +49 (0) 30 429 18 82](tel:+49(0)304291882)
+- [  +49 30 4291882](tel:+49304291882)
  
  
  
@@ -188,7 +188,7 @@ Blumen besitzen die Gabe, eine wohltuende Atmosphäre zu schaffen. Ein Besuch be
 
 
 
-  ![SUNMI P2 SE](https://www.cw-softpos.de/web/image/1370-1f8f555a/p2-SE.webp "SUNMI P2 SE") ##### SUNMI P2 SE
+  ![](https://www.cw-softpos.de/web/image/5093-c774dbf0/P3.webp) ##### SUNMI P3
 
 - Minimaler Platzbedarf, perfektes und schnelles Handling
 - Mobil wie auch stationär verwendbar
@@ -222,15 +222,17 @@ Blumen besitzen die Gabe, eine wohltuende Atmosphäre zu schaffen. Ein Besuch be
 - [Handel](https://www.cw-softpos.de/handel)
 - [Gastronomie](https://www.cw-softpos.de/gastronomie)
 - [FAQ](https://www.cw-softpos.de/faq)
+- [Bäckerei](https://www.cw-softpos.de/baeckerei)
 - [Floristik](https://www.cw-softpos.de/blumenladen)
-- [Friseure](https://www.cw-softpos.de/friseur)
+
+[Friseure](https://www.cw-softpos.de/friseur)
 
 
 
 ##### Kontakt aufnehmen
 
 - <info@cw-soft.de>
-- [+49 (0) 30 429 1882](tel://+49(0)304291882)
+- [+49 30 4291882](tel:+49304291882)
  
  
 
@@ -240,9 +242,7 @@ Blumen besitzen die Gabe, eine wohltuende Atmosphäre zu schaffen. Ein Besuch be
 Friedrichstraße 95
 10117 Berlin
 
- 
 
- 
 
  
 

@@ -1,4 +1,4 @@
-FAQ zum Kassensystem CW-SoftPOS | Berlin      [Zum Inhalt springen](https://www.cw-softpos.de/faq#wrap)   [ ![cw-softpos.de](https://www.cw-softpos.de/web/image/website/1/logo/cw-softpos.de?unique=5d412c1) ](https://www.cw-softpos.de/)- [ Startseite ](https://www.cw-softpos.de/)
+Fragen, Antworten, Quintessenzen zum Kassensystem CW-SoftPOS | Berlin      [Zum Inhalt springen](https://www.cw-softpos.de/faq#wrap)   [ ![cw-softpos.de](https://www.cw-softpos.de/web/image/website/1/logo/cw-softpos.de?unique=04892f2) ](https://www.cw-softpos.de/)- [ Startseite ](https://www.cw-softpos.de/)
 - [ Das Konzept ](https://www.cw-softpos.de/das-konzept)
 - [ Branchen ](https://www.cw-softpos.de/faq) #### handel/Retail![Einzelhandelskasse](https://www.cw-softpos.de/web/image/1318-bb737c7b/handel.webp?access_token=9e1a73c6-cc04-47a6-94df-202f7cde61c0)
     
@@ -30,18 +30,18 @@ FAQ zum Kassensystem CW-SoftPOS | Berlin      [Zum Inhalt springen](https://www.
     
      
     
-      [Kassenzubehör](https://www.cw-softpos.de/zubehoer) [Erweiterungen](https://www.cw-softpos.de/kontakt) [ERP-Lösungen](https://www.cw-softpos.de/erp) [Hotel-PMS Lösungen](https://www.cw-softpos.de/kontakt)
+      [Kassenzubehör](https://www.cw-softpos.de/zubehoer) [ERP-Lösungen](https://www.cw-softpos.de/erp)
 - [ Konfigurator ](https://www.cw-softpos.de/konfigurator2)
 - [ FAQ ](https://www.cw-softpos.de/faq)
 - [ Kontakt ](https://www.cw-softpos.de/kontakt)
 - [ AGB ](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen)
 - [ Impressum ](https://www.cw-softpos.de/impressum)
  
-- [  +49 (0) 30 429 18 82](tel:+49(0)304291882)
+- [  +49 30 4291882](tel:+49304291882)
  
  
 
-   [ ![cw-softpos.de](https://www.cw-softpos.de/web/image/website/1/logo/cw-softpos.de?unique=5d412c1) ](https://www.cw-softpos.de/)- 
+   [ ![cw-softpos.de](https://www.cw-softpos.de/web/image/website/1/logo/cw-softpos.de?unique=04892f2) ](https://www.cw-softpos.de/)- 
  
   
 
@@ -54,7 +54,7 @@ FAQ zum Kassensystem CW-SoftPOS | Berlin      [Zum Inhalt springen](https://www.
 - [ AGB ](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen)
 - [ Impressum ](https://www.cw-softpos.de/impressum)
  
-- [  +49 (0) 30 429 18 82](tel:+49(0)304291882)
+- [  +49 30 4291882](tel:+49304291882)
  
  
  
@@ -100,7 +100,7 @@ Du findest eine vollständige Testversion unserer Kassen Lösung im SUNMI Store.
 
  #### Ich möchte CW-SoftPOS kaufen, was muss ich tun?
 
-Nichts leichter als das! Fülle das Kontaktformular aus und wir melden uns bei dir binnen einem Werktag.
+Nichts leichter als das! Fülle das Kontaktformular aus und wir melden uns kurzfristig.
 
  
 
@@ -110,7 +110,7 @@ Nichts leichter als das! Fülle das Kontaktformular aus und wir melden uns bei d
 
  #### Ich habe mich für CW-SoftPOS entschieden, welche Preismodelle habe ich zur Auswahl?
 
-Wir unterscheiden grundsätzlich zwischen einer Gastro Lizenz (mit Tischverwaltung) und einer Retail Lizenz (ohne Tischverwaltung). Gerne beraten wir dich zu Vor und Nachteilen.
+Wir unterscheiden grundsätzlich zwischen einer Gastro Lizenz (mit Tischverwaltung) und einer Retail Lizenz (ohne Tischverwaltung). Gerne beraten wir dich zu Vor- und Nachteilen.
 
 Lizenzgebühren beziehen sich immer auf die Anzahl der verwendeten Geräte. Ein Gerät = 1x Lizenz
 
@@ -122,7 +122,7 @@ Du kannst dich entscheiden, monatliche Lizenzgebühren oder Jahresabo. Hier komm
 
 
 
- #### Gibt es neben Lizenzgebühren auch Initialkosten?
+ #### Gibt es neben Lizenzgebühren auch Installationskosten?
 
 Ja, da wir fertig konfigurierte Kassensysteme ausliefern, ergeben sich einmalige Installationskosten, sodass du dich um nichts mehr kümmern musst. Durch unsere Plug and Play - Lösung ersparen wir dir viel Arbeit und Zeit. Gerne machen wir dir ein Angebot
 
@@ -180,11 +180,11 @@ Ein Cloud System hat für den Benutzer große Vorteile. Du kannst auf deine Stam
 #### 
 
 
-Ja, eine stärke von CW-SoftPOS ist der Umgang mit "Clients", den sogenannten Funkbonier Geräten. Beliebig viele mobile Geräte können in das Kassen Netzwerk gehängt werden und ihre Kellner können Konfliktfrei arbeiten. Du sparst deinen Kellnern viele leere Meter und gewinnst jede Menge Zeit beim Gast.
+Ja, eine stärke von CW-SoftPOS ist der Umgang mit "Clients", den sogenannten Handhelds. Beliebig viele mobile Geräte können in das Kassen Netzwerk eingebunden werden und die Kellner/Servicepersonal kann Konfliktfrei arbeiten. Du sparst deinen Kellnern viele leere Meter und gewinnst jede Menge Zeit beim Gast.
 
-Die Clients kommunizieren mit der Hauptkasse über ein lokales Netzwerk (Wlan), dies bedeutet, dass du auch bei totalem Internetausfall weiter mit deinen Funkbonierern arbeiten kannst.
+Die Clients kommunizieren mit der Hauptkasse über ein lokales Netzwerk (WLAN), dies bedeutet, dass du auch bei totalem Internetausfall weiter mit deinen Handhelds arbeiten kannst.
 
-Selbst wenn der Wlan Empfang in entlegenen Bereichen deines Betriebs schwächelt finden die Geräte Ihre Hauptkassa und du kannst reibungslos weiterarbeiten.
+Selbst wenn der WLAN Empfang in entlegenen Bereichen deines Betriebs schwächelt finden die Geräte Ihre Hauptkasse, und du kannst reibungslos weiterarbeiten.
 
 Diese Systemstabilität ist einzigartig in der europäischen Kassenlandschaft.
 
@@ -199,7 +199,7 @@ Diese Systemstabilität ist einzigartig in der europäischen Kassenlandschaft.
 #### 
 
 
-Nein, Updates sind in unseren Lizenzpreisen inkludiert. Wir erweitern laufend unser Produkt mit neuen Funktionen und Features welche wir mit regelmäßigen Updates zur Verfügung stellen.
+Nein, Updates sind in unseren Lizenzpreisen inklusive. Wir erweitern laufend unser Produkt mit neuen Funktionen und Features welche wir mit regelmäßigen Updates zur Verfügung stellen.
 
 
 
@@ -207,12 +207,12 @@ Nein, Updates sind in unseren Lizenzpreisen inkludiert. Wir erweitern laufend un
 
 
 
- #### Was ist ein "All in One" Gerät? Was kostet sowas?
+ #### Was ist ein "All-in-ONE" Gerät? Was kostet sowas?
 
 #### 
 
 
-Wir bezeichnen Kassen Hardware in welcher Bildschirm, Drucker und ggf. Scanner in einem Gerät verbaut sind als "All in One" Geräte. Es ergibt sich ein preislichen Vorteil von ca. 30% im Vergleich zu den einzelnen Komponenten. Zusätzlich wirkt dein Arbeitsplatz weit aufgeräumter durch den wegfallenden Kabelsalat.
+Wir bezeichnen Kassen Hardware in welcher Bildschirm, Drucker, NFC und Chip &amp; Pin für Kartenzahlungen und ggf. Scanner in einem Gerät verbaut sind als "All-in-One" Geräte. Es ergibt sich ein preislichen Vorteil von ca. 30% im Vergleich zu den einzelnen Komponenten. Zusätzlich wirkt dein Arbeitsplatz weit aufgeräumter durch den wegfallenden Kabelsalat. Zu All-In-One Gerät bieten wir All-In-One Funktionalität: Bonieren, Kassieren (auch Kartenzahlung inkl.), Rechnungsdruck.
 
 
 
@@ -234,13 +234,13 @@ Wir bezeichnen Kassen Hardware in welcher Bildschirm, Drucker und ggf. Scanner i
 
 
 
- #### Was unterscheidet eine Gastro Kasse von einer Kassenlösung im Bereich Handel ?
+ #### Was unterscheidet eine Gastronomie Kasse von einer Kassenlösung im Bereich Handel ?
 
 
 #### 
 
 
-Die Logik und die Benutzeroberfläche ist bei allen CW-SoftPOS Produkten gleich. Die Gastro Variante unterscheidet sich durch einen erweiterten Funktionsumfang um den Bedürfnissen der Gastronomie gerecht zu werden. Zu diesen Funktionen zählen unter anderen:
+Die Logik und die Benutzeroberfläche ist bei allen CW-SoftPOS Produkten gleich. Die Gastronomie Variante unterscheidet sich durch einen erweiterten Funktionsumfang um den Bedürfnissen der Gastronomie gerecht zu werden. Zu diesen Funktionen zählen unter anderen:
 
 - Tischverwaltung
 - Tische teilen
@@ -300,15 +300,17 @@ Ja! Ein modernes und benutzerfreundliches Kassenbuch ist in unseren Lizenzen kos
 - [Handel](https://www.cw-softpos.de/handel)
 - [Gastronomie](https://www.cw-softpos.de/gastronomie)
 - [FAQ](https://www.cw-softpos.de/faq)
+- [Bäckerei](https://www.cw-softpos.de/baeckerei)
 - [Floristik](https://www.cw-softpos.de/blumenladen)
-- [Friseure](https://www.cw-softpos.de/friseur)
+
+[Friseure](https://www.cw-softpos.de/friseur)
 
 
 
 ##### Kontakt aufnehmen
 
 - <info@cw-soft.de>
-- [+49 (0) 30 429 1882](tel://+49(0)304291882)
+- [+49 30 4291882](tel:+49304291882)
  
  
 
@@ -318,9 +320,7 @@ Ja! Ein modernes und benutzerfreundliches Kassenbuch ist in unseren Lizenzen kos
 Friedrichstraße 95
 10117 Berlin
 
- 
 
- 
 
  
 

@@ -1,4 +1,4 @@
-Kassensystem für Einzelhandel &amp; Retail | CW-SoftPOS      [Zum Inhalt springen](https://www.cw-softpos.de/handel#wrap)   [ ![cw-softpos.de](https://www.cw-softpos.de/web/image/website/1/logo/cw-softpos.de?unique=5d412c1) ](https://www.cw-softpos.de/)- [ Startseite ](https://www.cw-softpos.de/)
+Kassensystem für Einzelhandel &amp; Retail | CW-SoftPOS      [Zum Inhalt springen](https://www.cw-softpos.de/handel#wrap)   [ ![cw-softpos.de](https://www.cw-softpos.de/web/image/website/1/logo/cw-softpos.de?unique=04892f2) ](https://www.cw-softpos.de/)- [ Startseite ](https://www.cw-softpos.de/)
 - [ Das Konzept ](https://www.cw-softpos.de/das-konzept)
 - [ Branchen ](https://www.cw-softpos.de/handel) #### handel/Retail![Einzelhandelskasse](https://www.cw-softpos.de/web/image/1318-bb737c7b/handel.webp?access_token=9e1a73c6-cc04-47a6-94df-202f7cde61c0)
     
@@ -30,18 +30,18 @@ Kassensystem für Einzelhandel &amp; Retail | CW-SoftPOS      [Zum Inhalt spring
     
      
     
-      [Kassenzubehör](https://www.cw-softpos.de/zubehoer) [Erweiterungen](https://www.cw-softpos.de/kontakt) [ERP-Lösungen](https://www.cw-softpos.de/erp) [Hotel-PMS Lösungen](https://www.cw-softpos.de/kontakt)
+      [Kassenzubehör](https://www.cw-softpos.de/zubehoer) [ERP-Lösungen](https://www.cw-softpos.de/erp)
 - [ Konfigurator ](https://www.cw-softpos.de/konfigurator2)
 - [ FAQ ](https://www.cw-softpos.de/faq)
 - [ Kontakt ](https://www.cw-softpos.de/kontakt)
 - [ AGB ](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen)
 - [ Impressum ](https://www.cw-softpos.de/impressum)
  
-- [  +49 (0) 30 429 18 82](tel:+49(0)304291882)
+- [  +49 30 4291882](tel:+49304291882)
  
  
 
-   [ ![cw-softpos.de](https://www.cw-softpos.de/web/image/website/1/logo/cw-softpos.de?unique=5d412c1) ](https://www.cw-softpos.de/)- 
+   [ ![cw-softpos.de](https://www.cw-softpos.de/web/image/website/1/logo/cw-softpos.de?unique=04892f2) ](https://www.cw-softpos.de/)- 
  
   
 
@@ -54,7 +54,7 @@ Kassensystem für Einzelhandel &amp; Retail | CW-SoftPOS      [Zum Inhalt spring
 - [ AGB ](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen)
 - [ Impressum ](https://www.cw-softpos.de/impressum)
  
-- [  +49 (0) 30 429 18 82](tel:+49(0)304291882)
+- [  +49 30 4291882](tel:+49304291882)
  
  
  
@@ -100,7 +100,7 @@ Das CW-Soft**POS** Kassensystem bietet eine umfassende Lösung, die perfekt auf 
 - Geeignet für kleine Unternehmen bis hin zu großen Filialketten
 - Top Preis-Leistungs-Verhältnis
 
-All In One Touchkassen mit integriertem Drucker, Kundenmonitor inkl. NFC für Kartenzahlungen, nach Bedarf auch mit integrierter &amp; zertifizierter Waage.
+All In One Touchkassen mit integriertem Drucker, Kundenmonitor inkl. NFC für Kartenzahlungen, **nach Bedarf auch mit integrierter &amp; zertifizierter Waage**.
 
 Im Gegensatz zu den herkömmlichen Lösungen, ist die CW-Soft**POS** Waage mit Registrierkasse eine **kosteneffiziente Option** bei der Anschaffung.
 
@@ -141,14 +141,15 @@ Im täglichen Trubel des Fach- und Detailhandels kann man schnell den Überblick
 
  
 
-  ![SUNMI V3 mix](https://www.cw-softpos.de/web/image/1363-7804e738/v3mix.webp "SUNMI V3 mix") ##### SUNMI V3 mix
+  ![SUNMI V3 mix](https://www.cw-softpos.de/web/image/1363-7804e738/v3mix.webp "SUNMI V3 mix") ##### SUNMI V3 / P3 mix
 
-- Premium All in One Standgerät
+- Premium All-in-One Gerät
 - 10" Touchscreen
 - Monitor drehbar
-- Toucheinheit mit Drucker abnehmbar
+- Touchpad mit Drucker abnehmbar
 - 80mm Thermodrucker verbaut
-- NFC für Kartenazahlung
+- NFC für Kartenzahlung
+- Kartenzahlung per Chip&amp;PIN (nur bei P3 Mix Model)
 - TOP Preis-Leistungs-Verhältnis
 
 [Kontakt](https://www.cw-softpos.de/kontakt#top)
@@ -176,14 +177,14 @@ Im täglichen Trubel des Fach- und Detailhandels kann man schnell den Überblick
 
 
 
-  ![SUNMI P2 SE](https://www.cw-softpos.de/web/image/1370-1f8f555a/p2-SE.webp "SUNMI P2 SE") ##### SUNMI P2 SE
+  ![](https://www.cw-softpos.de/web/image/5093-c774dbf0/P3.webp) ##### SUNMI P3
 
 Minimaler Platzbedarf, perfektes und schnelles Handling
 
 - Mobil wie auch stationär verwendbar
 - Integrierte Kartenzahlung (Spart zusätzliches Kartenterminal!)
-- Eingebauter Drucker &amp; Laserscanner zum schnellen Scannen von Verkaufsprodukten
-- All In One Gerät: störungsfreier Betrieb ohne Kabelsalat und Ausfälle
+- Eingebauter Drucker
+- All-In-One Gerät: störungsfreier Betrieb ohne Kabelsalat und Ausfälle
 
 [Kontakt](https://www.cw-softpos.de/kontakt#top)
 
@@ -211,15 +212,17 @@ Minimaler Platzbedarf, perfektes und schnelles Handling
 - [Handel](https://www.cw-softpos.de/handel)
 - [Gastronomie](https://www.cw-softpos.de/gastronomie)
 - [FAQ](https://www.cw-softpos.de/faq)
+- [Bäckerei](https://www.cw-softpos.de/baeckerei)
 - [Floristik](https://www.cw-softpos.de/blumenladen)
-- [Friseure](https://www.cw-softpos.de/friseur)
+
+[Friseure](https://www.cw-softpos.de/friseur)
 
 
 
 ##### Kontakt aufnehmen
 
 - <info@cw-soft.de>
-- [+49 (0) 30 429 1882](tel://+49(0)304291882)
+- [+49 30 4291882](tel:+49304291882)
  
  
 
@@ -229,9 +232,7 @@ Minimaler Platzbedarf, perfektes und schnelles Handling
 Friedrichstraße 95
 10117 Berlin
 
- 
 
- 
 
  
 

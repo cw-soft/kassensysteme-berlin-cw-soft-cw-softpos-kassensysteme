@@ -1,4 +1,4 @@
-Berlin | AGB CW-Soft Kassensysteme                                [ ![Logo der CW-Soft HogaWare gmbH aus Berlin mit Schriftzug Kassensysteme und mehr](https://cw-soft.de/berliner-kontakt-der-cw-soft/fileadmin/template/img/neueCW/Kassensysteme_und_mehr.jpg "Kassensysteme und mehr") Logo der CW-Soft HogaWare gmbH aus Berlin mit Schriftzug Kassensysteme und mehr  ](https://cw-soft.de/ "Kassensysteme")
+Berlin | AGB CW-Soft Kassensysteme                                  [ ![Logo der CW-Soft HogaWare gmbH aus Berlin mit Schriftzug Kassensysteme und mehr](https://cw-soft.de/berliner-kontakt-der-cw-soft/fileadmin/template/img/neueCW/Kassensysteme_und_mehr.jpg "Kassensysteme und mehr") Logo der CW-Soft HogaWare gmbH aus Berlin mit Schriftzug Kassensysteme und mehr  ](https://cw-soft.de/ "Kassensysteme")
 
    1. AGB
  

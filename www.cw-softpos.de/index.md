@@ -1,4 +1,4 @@
-CW-SoftPOS: Kassensystem für Gastro &amp; Events      [Zum Inhalt springen](https://www.cw-softpos.de/#wrap)   [ ![cw-softpos.de](https://www.cw-softpos.de/web/image/website/1/logo/cw-softpos.de?unique=5d412c1) ](https://www.cw-softpos.de/)- [ Startseite ](https://www.cw-softpos.de/)
+CW-SoftPOS - Kassensystem für Handel, Gastronomie &amp; Events      [Zum Inhalt springen](https://www.cw-softpos.de/#wrap)   [ ![cw-softpos.de](https://www.cw-softpos.de/web/image/website/1/logo/cw-softpos.de?unique=04892f2) ](https://www.cw-softpos.de/)- [ Startseite ](https://www.cw-softpos.de/)
 - [ Das Konzept ](https://www.cw-softpos.de/das-konzept)
 - [ Branchen ](https://www.cw-softpos.de/) #### handel/Retail![Einzelhandelskasse](https://www.cw-softpos.de/web/image/1318-bb737c7b/handel.webp?access_token=9e1a73c6-cc04-47a6-94df-202f7cde61c0)
     
@@ -30,18 +30,18 @@ CW-SoftPOS: Kassensystem für Gastro &amp; Events      [Zum Inhalt springen](htt
     
      
     
-      [Kassenzubehör](https://www.cw-softpos.de/zubehoer) [Erweiterungen](https://www.cw-softpos.de/kontakt) [ERP-Lösungen](https://www.cw-softpos.de/erp) [Hotel-PMS Lösungen](https://www.cw-softpos.de/kontakt)
+      [Kassenzubehör](https://www.cw-softpos.de/zubehoer) [ERP-Lösungen](https://www.cw-softpos.de/erp)
 - [ Konfigurator ](https://www.cw-softpos.de/konfigurator2)
 - [ FAQ ](https://www.cw-softpos.de/faq)
 - [ Kontakt ](https://www.cw-softpos.de/kontakt)
 - [ AGB ](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen)
 - [ Impressum ](https://www.cw-softpos.de/impressum)
  
-- [  +49 (0) 30 429 18 82](tel:+49(0)304291882)
+- [  +49 30 4291882](tel:+49304291882)
  
  
 
-   [ ![cw-softpos.de](https://www.cw-softpos.de/web/image/website/1/logo/cw-softpos.de?unique=5d412c1) ](https://www.cw-softpos.de/)- 
+   [ ![cw-softpos.de](https://www.cw-softpos.de/web/image/website/1/logo/cw-softpos.de?unique=04892f2) ](https://www.cw-softpos.de/)- 
  
   
 
@@ -54,7 +54,7 @@ CW-SoftPOS: Kassensystem für Gastro &amp; Events      [Zum Inhalt springen](htt
 - [ AGB ](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen)
 - [ Impressum ](https://www.cw-softpos.de/impressum)
  
-- [  +49 (0) 30 429 18 82](tel:+49(0)304291882)
+- [  +49 30 4291882](tel:+49304291882)
  
  
  
@@ -75,11 +75,29 @@ CW-SoftPOS: Kassensystem für Gastro &amp; Events      [Zum Inhalt springen](htt
 
  
 
- ![CW-SoftPOS All in One Kassensysteme und Payment Solutions](https://www.cw-softpos.de/web/image/1301-aeb24fdb/CW-SoftPOS-Logo-hintergrund.svg "CW-SoftPOS Logo")
+ ![CW-SoftPOS All-in-One Kassensysteme und Payment Solutions](https://www.cw-softpos.de/web/image/1301-aeb24fdb/CW-SoftPOS-Logo-hintergrund.svg "CW-SoftPOS Logo")
 
-![Mobile Kassen, wie Orderman](https://www.cw-softpos.de/web/image/3589-e9ef19a1/All-in-One-zertifiziert.webp "Mobile Kassen")
+![Mobile Kassen mit Kartenzahlung](https://www.cw-softpos.de/web/image/3589-e9ef19a1/All-in-One-zertifiziert.webp "Mobile Kassen")
 
-[](https://www.cw-softpos.de/ "Nach unten zum nächsten Abschnitt scrollen")CW-SoftPOS 
+[](https://www.cw-softpos.de/ "Nach unten zum nächsten Abschnitt scrollen")![SUNMI P3 Mix - Kontaktlos mit NFC](https://www.cw-softpos.de/web/image/5248-17a17891/P3Mix-Kontaktlos.webp "SUNMI P3 Mix")
+
+![SUNMI P3 Mix - Tap to Pay Zahlung](https://www.cw-softpos.de/web/image/5259-888713d2/P3Mix-TapToPay.webp "SUNMI P3 Mix")
+
+![SUNMI P3 Mix - Zahlung per Chip & PIN](https://www.cw-softpos.de/web/image/5250-1bc62dc9/P3Mix-Chip%26PIN.webp "SUNMI P3 Mix")
+
+![SUNMI P3 - Ein Allrounder für alle Zahlungsarten](https://www.cw-softpos.de/web/image/5260-7d1e01bf/P3-allrounder.webp "SUNMI P3")
+
+
+
+Vorherige
+
+Nächste
+
+
+
+
+
+ CW-SoftPOS 
 ===========
 
 All in One Kassensysteme &amp; Payment Solutions
@@ -101,17 +119,17 @@ All in One Kassensysteme &amp; Payment Solutions
 
    ![Sicher & Stabil](https://www.cw-softpos.de/web/image/1289-939eebe4/sperren1.webp) ##### Sicher &amp; Stabil
 
-Ein Kassensystem muss vor allem eines sein: ein verlässlicher Partner. Zu jeder Uhrzeit und in jeder Situation. CW-Soft**POS** bietet deshalb:
+Ein Kassensystem muss vor allem eines sein, ein verlässlicher Partner. Zu jeder Uhrzeit und in jeder Situation. CW-Soft**POS** bietet deshalb:
 
 Ein auf Dauernutzung ausgelegtes System
 
-- Funkboniersysteme welche auch in entfernten Räumen erreichbar sind
-- Einsatz von  **beliebig vielen Funkbonierern,**  störungsfrei im selben Netzwerk
+- stationäre und mobile Kassen welche auch in entfernten Räumen erreichbar sind
+- Einsatz von  **beliebig vielen mobilen Kassen,**  störungsfrei im selben Netzwerk
 - Sichere Datenhaltung und Wiederherstellung
 - Über  **privaten Cloud Zugang**  zu verwalten
-- lange Haltbarkeit der Batterie der Funkboniersysteme
+- stabile, professionelle Hardware ausgelegt auf Dauerbetrieb
 - Staub- und Spritzwasser geschützte Geräte
-- Umfassende Garantie bei Hardwareschäden und Support-Service
+- Support-Service
 
  
 
@@ -146,7 +164,8 @@ Zeitsparende und einfache Bedienung dank innovativer Wischgesten.
 
 - Schnelles Bonieren (durch Favoriten) und schnelles Bezahlen.
 - **Payment Connector,**  nahtlose Anbindung an Bezahl Terminals sorgen für schnellen Checkout
-- Kurze Einarbeitungszeit von Mitarbeitern durch bereits gewohnte Nutzung von Smartphones.
+- All-in-One Geräte sparen Wege und beschleunigen den Abrechnungsprozess - Bonieren &amp; Kassieren
+- Kurze Einarbeitungszeit von Mitarbeitern
 - Umfangreiches und regelmäßiges Reporting
 - **Restgeldrechner**  erleichtert das Kassieren
 
@@ -162,14 +181,13 @@ Zeitsparende und einfache Bedienung dank innovativer Wischgesten.
 
    ![Online und Offline](https://www.cw-softpos.de/web/image/1290-32ad6d77/wlan1.webp) ##### Online und Offline
 
- Wenn mal die Internet Verbindung im Lokal ausfällt, stehen die meisten Kassensysteme. Nicht so bei **CW-SoftPOS**! Hauptkasse sowohl als auch Funkboniersysteme können weiterhin arbeiten.
+ Wenn mal die Internet Verbindung im Lokal ausfällt, kein Problem mit **CW-SoftPOS**! Sowohl Hauptkasse als auch Handhelds können weiterhin arbeiten.
 
 Sobald die Internetverbindung wieder da ist, erfolgt die **Synchronisation mit der Cloud.**
 
-- Funkboniersysteme können ebenfalls Offline arbeiten.
 - Bewegungsdaten Synchronisieren bei Bedarf in die Cloud.
 - Offline Betrieb auch  **über längere Zeit**  kein Problem
-- **Ideal für Betriebe** die mit schwankender Internetverbindung zu kämpfen haben, zB. **Skihütten, Ferien Appartements, große Veranstaltungen** in entlegenen Gegenden oder für den Einsatz auf **Messen oder Outdoor Verkaufsflächen wie Bauernmärkten oder Weihnachtsmärkten**
+- **Ideal für Betriebe** die mit schwankender Internetverbindung zu kämpfen haben, z.B. **Foodtrucks, große Veranstaltungen** in entlegenen Gegenden oder für den Einsatz auf **Messen oder Outdoor Verkaufsflächen wie Bauernmärkten oder Weihnachtsmärkten**
 
  
 
@@ -179,17 +197,17 @@ Sobald die Internetverbindung wieder da ist, erfolgt die **Synchronisation mit d
 
   ![Hardware](https://www.cw-softpos.de/web/image/1255-5925642a/laptop1.webp) ##### Hardware
 
- Als Android Software läuft **CW-SoftPOS** auf sämtlichen modernen Android Geräten, wie Handys oder Tablets sowie auf professioneller Kassen Hardware gleichermaßen reibungslos.
+ Als Android Software läuft **CW-SoftPOS** auf sämtlichen modernen Android Geräten, wie Tablets sowie auf professioneller Kassen Hardware gleichermaßen reibungslos.
 
 Android Software mit  **höchster Kompatibilität**
 
-- Hochwertige Funkboniersysteme ab 350€
+- Hochwertige Handhelds zu guten Preisen
 - **Top Preis/Leistung**  Verhältnis bei Profi- Hardware
 - **Fernwartung und problemlose Updates**
 - Großes Sortiment an Zusatzprodukten:  **Drucker, Scanner, Kassenladen uvm.**
 - **Küchenmonitor**
 - **Schnelle Lieferzeiten**
-- Umfassende Garantie bei Hardwareschäden und Support-Service
+- Support-Service
 
  
 
@@ -199,9 +217,9 @@ Android Software mit  **höchster Kompatibilität**
 
   ![Transparent & fair](https://www.cw-softpos.de/web/image/1291-757136b3/banknote1.webp) ##### Transparent &amp; fair
 
- Du hast versteckte Kosten, unzuverlässigen Support und unverschämte Wartungsverträge satt? Wir auch! Bei CW-Soft**POS** weißt du woran du bist. Transparent und fair, anders kann es nicht sein.
+ Du hast versteckte Kosten, unzuverlässigen Support und unverschämte Wartungsverträge satt? Bei CW-Soft**POS** weißt du woran du bist. Transparent und fair, anders kann es nicht sein.
 
-**"All in" Lizenzpreise: Wartung und Support in monatlichen Beiträgen inkludiert.**
+**"All in" Lizenzpreise: Wartung und Support in monatlichen Beiträgen inklusive**
 
 - Kurze Bindungsfristen
 - Faire Installations Gebühren, transparente Stundensätze
@@ -253,9 +271,7 @@ Die simple Kassen Lösung für jede klassische Branche des Fach- und Einzelhande
 
  
 
- ![Kompakte, smarte Kasse SUNMI V3 MIX](https://www.cw-softpos.de/web/image/1391-1d9ee36c/v3mix-1.webp "SUNMI V3 MIX")
-
-![Handel](https://www.cw-softpos.de/web/image/933-fcc05c15/Handel.webp)
+ ![Kompakte, smarte Kasse SUNMI V3 MIX](https://www.cw-softpos.de/web/image/1391-1d9ee36c/v3mix-1.webp "SUNMI V3 MIX") 
 
 
 
@@ -268,9 +284,9 @@ Die simple Kassen Lösung für jede klassische Branche des Fach- und Einzelhande
 ### CW-SoftPOS GASTRO
 
 
-Du bist auf der Suche nach einer Leistungsstarken, funktionellen und benutzerfreundlichen Kassen Lösung für deinen Betrieb die keine Wünsche offen lässt? Du bist hier richtig.
+Du bist auf der Suche nach einer Leistungsstarken, funktionellen und benutzerfreundlichen Kassen Lösung für deinen Betrieb ? Du bist hier richtig.
 
-Seit vielen Jahren erfolgreich in der Gastronomie im Einsatz wissen wir um die harten Anforderungen der Branche bescheid. Unser Android basiertes Kassensystem zeichnet sich durch Netzwerk Stabilität, Offline Fähigkeit sowie eine extrem benutzerfreundlich Bedienung aus. Netzwerkstabilität sowie der Konfliktfreie Umgang mit **Funkbonier** Geräten erachten wir als absolutes "muss" eines modernen Gastro Systems.
+Seit vielen Jahren erfolgreich in der Gastronomie im Einsatz wissen wir um die harten Anforderungen der Branche bescheid. Unser Android basiertes Kassensystem zeichnet sich durch Netzwerk Stabilität, Offline Fähigkeit sowie eine extrem benutzerfreundlich Bedienung aus. Netzwerkstabilität sowie der Konfliktfreie Umgang mit Handhelds/mobilen Geräten erachten wir als absolutes "muss" eines modernen Gastro Systems.
 
 [Kassensysteme für die Gastronomie](https://www.cw-softpos.de/gastronomie)
 
@@ -294,8 +310,6 @@ Seit vielen Jahren erfolgreich in der Gastronomie im Einsatz wissen wir um die h
 
  
 
-![Gastro](https://www.cw-softpos.de/web/image/931-5b6c9653/gastro.png)
-
  ![Smarte Kasse SUNMI T3 Pro Max](https://www.cw-softpos.de/web/image/1384-01c4af56/d3promax%2Bp2se.webp "SUNMI T3 Pro Max") 
 
 
@@ -311,7 +325,7 @@ Seit vielen Jahren erfolgreich in der Gastronomie im Einsatz wissen wir um die h
 
 Schnelle Bedienung, schnelles kassieren, ob BAR oder per KARTENZAHLUNG, den Überblick nicht verlieren, sind die KO Kriterien für die Kasse auf einem Event. Die Retail/Event Variante unserer Kassen Lösung verfügt beinahe über den gleichen Funktionsumfang wie die Gastronomie Version, einzig die Tischverwaltung und Features wie "Tischwechsel" und "Split Kassieren" fallen weg.
 
-Unlimitierte Produktanzahl, einfache Importe von Bestands- und Produktlisten, **Zuordnung der Produktlisten zu einem Event**, sowie eine übersichtliche Benutzeroberfläche machen dieses Kassensystem zu einem verlässlichen Partner für deinen Betrieb. Über den CW-SoftPOS Cloud Zugang lassen sich Stammdaten sowie Produkt komfortabel von daheim aus pflegen und Umsatzzahlen und Auswertungen können in Echtzeit verfolgt und vorgenommen werden.
+Unlimitierte Produktanzahl, einfache Importe von Bestands- und Produktlisten, **Zuordnung der Produktlisten zu einem Event**, sowie eine übersichtliche Benutzeroberfläche machen dieses Kassensystem zu einem verlässlichen Partner für deinen Betrieb. Über den CW-SoftPOS Cloud Zugang lassen sich Stammdaten sowie Produkt komfortabel von zu Hause aus pflegen und Umsatzzahlen und Auswertungen können in Echtzeit verfolgt und vorgenommen werden.
 
 [Kassensysteme für den Event](https://www.cw-softpos.de/event)
 
@@ -334,8 +348,6 @@ Unlimitierte Produktanzahl, einfache Importe von Bestands- und Produktlisten, **
 [Kassensysteme für den Event](https://www.cw-softpos.de/event)
 
  
-
-![Event](https://www.cw-softpos.de/web/image/1392-40a53f97/event.webp)
 
  ![Kompakte, smarte Kasse SUNMI D3 mini](https://www.cw-softpos.de/web/image/1903-6d36f988/D3mini-klein.webp "SUNMI D3 mini") 
 
@@ -445,7 +457,7 @@ Unsere Partner
 
  
 
-  [![Kassenhardware von Sunmi mit Android](https://www.cw-softpos.de/web/image/1602-f95b84dd/Logo-sunmi.png "www.sunmi.com")](http://www.sunmi.com) 
+  [![Kassenhardware von Sunmi mit Android](https://www.cw-softpos.de/web/image/1602-f95b84dd/Logo-sunmi.png "www.sunmi.com")](http://www.sunmi.com/eu) 
 
  [![TSE in der Cloud](https://www.cw-softpos.de/web/image/1604-89878a7e/partner-referenz-fiskaly.webp "www.fiskaly.com")](http://www.fiskaly.com) 
 
@@ -479,15 +491,17 @@ Unsere Partner
 - [Handel](https://www.cw-softpos.de/handel)
 - [Gastronomie](https://www.cw-softpos.de/gastronomie)
 - [FAQ](https://www.cw-softpos.de/faq)
+- [Bäckerei](https://www.cw-softpos.de/baeckerei)
 - [Floristik](https://www.cw-softpos.de/blumenladen)
-- [Friseure](https://www.cw-softpos.de/friseur)
+
+[Friseure](https://www.cw-softpos.de/friseur)
 
 
 
 ##### Kontakt aufnehmen
 
 - <info@cw-soft.de>
-- [+49 (0) 30 429 1882](tel://+49(0)304291882)
+- [+49 30 4291882](tel:+49304291882)
  
  
 
@@ -497,9 +511,7 @@ Unsere Partner
 Friedrichstraße 95
 10117 Berlin
 
- 
 
- 
 
  
 

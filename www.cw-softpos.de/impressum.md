@@ -1,4 +1,4 @@
-Impressum | Kassensystem CW-SoftPOS von CW-Soft      [Zum Inhalt springen](https://www.cw-softpos.de/impressum#wrap)   [ ![cw-softpos.de](https://www.cw-softpos.de/web/image/website/1/logo/cw-softpos.de?unique=5d412c1) ](https://www.cw-softpos.de/)- [ Startseite ](https://www.cw-softpos.de/)
+Impressum | Kassensystem CW-SoftPOS von CW-Soft      [Zum Inhalt springen](https://www.cw-softpos.de/impressum#wrap)   [ ![cw-softpos.de](https://www.cw-softpos.de/web/image/website/1/logo/cw-softpos.de?unique=04892f2) ](https://www.cw-softpos.de/)- [ Startseite ](https://www.cw-softpos.de/)
 - [ Das Konzept ](https://www.cw-softpos.de/das-konzept)
 - [ Branchen ](https://www.cw-softpos.de/impressum) #### handel/Retail![Einzelhandelskasse](https://www.cw-softpos.de/web/image/1318-bb737c7b/handel.webp?access_token=9e1a73c6-cc04-47a6-94df-202f7cde61c0)
     
@@ -30,18 +30,18 @@ Impressum | Kassensystem CW-SoftPOS von CW-Soft      [Zum Inhalt springen](https
     
      
     
-      [Kassenzubehör](https://www.cw-softpos.de/zubehoer) [Erweiterungen](https://www.cw-softpos.de/kontakt) [ERP-Lösungen](https://www.cw-softpos.de/erp) [Hotel-PMS Lösungen](https://www.cw-softpos.de/kontakt)
+      [Kassenzubehör](https://www.cw-softpos.de/zubehoer) [ERP-Lösungen](https://www.cw-softpos.de/erp)
 - [ Konfigurator ](https://www.cw-softpos.de/konfigurator2)
 - [ FAQ ](https://www.cw-softpos.de/faq)
 - [ Kontakt ](https://www.cw-softpos.de/kontakt)
 - [ AGB ](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen)
 - [ Impressum ](https://www.cw-softpos.de/impressum)
  
-- [  +49 (0) 30 429 18 82](tel:+49(0)304291882)
+- [  +49 30 4291882](tel:+49304291882)
  
  
 
-   [ ![cw-softpos.de](https://www.cw-softpos.de/web/image/website/1/logo/cw-softpos.de?unique=5d412c1) ](https://www.cw-softpos.de/)- 
+   [ ![cw-softpos.de](https://www.cw-softpos.de/web/image/website/1/logo/cw-softpos.de?unique=04892f2) ](https://www.cw-softpos.de/)- 
  
   
 
@@ -54,7 +54,7 @@ Impressum | Kassensystem CW-SoftPOS von CW-Soft      [Zum Inhalt springen](https
 - [ AGB ](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen)
 - [ Impressum ](https://www.cw-softpos.de/impressum)
  
-- [  +49 (0) 30 429 18 82](tel:+49(0)304291882)
+- [  +49 30 4291882](tel:+49304291882)
  
  
  
@@ -63,8 +63,8 @@ Impressum | Kassensystem CW-SoftPOS von CW-Soft      [Zum Inhalt springen](https
 
  
 
-   **Impressum der CW-Soft**
-=========================
+   **Impressum**
+=============
 
  
 
@@ -118,14 +118,6 @@ International: DE137201240
 
 
 
- **Rechtliche Hinweise**Das Landgericht Hamburg hat entschieden, dass der Betreiber einer Webseite für den Inhalt von Webangeboten verantwortlich gemacht werden kann, auf die er einen Verweis (Link) setzt, wenn er sich die Inhalte dieser Seite zu eigen macht. Wir haben alle Seiten, soweit wir auf sie verwiesen haben, nach bestem Können auf ihre Seriosität hin überprüft, machen uns deren Inhalte jedoch nicht zu eigen. Sofern sich wider Erwarten auf Seiten, die wir verwiesen haben (einen "Link" gesetzt), Inhalte befinden oder befunden haben, die gegen geltendes Recht oder gegen die guten Sitten verstoßen, distanzieren sich die Verantwortlichen ausdrücklich von diesen Inhalten und ebenfalls von allen Webangeboten auf die im Rahmen eines fremden Webangebotes verwiesen wird (Dritt-Links).
-
- 
-
- 
-
-
-
  **Copyright**Auf den Webseiten enthaltene Fotos &amp; Icons sind designed by Freepik (www.freepik.com)
 
 Das Copyright für veröffentlichte Grafiken, Animationen,und Texte liegt allein bei CW-Soft. Verwendung und/oder Vervielfältigung jeder Art ohne ausdrückliche, schriftliche Zustimmung der CW-Soft ist untersagt.
@@ -169,15 +161,17 @@ Friedrichstraße 95
 - [Handel](https://www.cw-softpos.de/handel)
 - [Gastronomie](https://www.cw-softpos.de/gastronomie)
 - [FAQ](https://www.cw-softpos.de/faq)
+- [Bäckerei](https://www.cw-softpos.de/baeckerei)
 - [Floristik](https://www.cw-softpos.de/blumenladen)
-- [Friseure](https://www.cw-softpos.de/friseur)
+
+[Friseure](https://www.cw-softpos.de/friseur)
 
 
 
 ##### Kontakt aufnehmen
 
 - <info@cw-soft.de>
-- [+49 (0) 30 429 1882](tel://+49(0)304291882)
+- [+49 30 4291882](tel:+49304291882)
  
  
 
@@ -187,9 +181,7 @@ Friedrichstraße 95
 Friedrichstraße 95
 10117 Berlin
 
- 
 
- 
 
  
 

@@ -2,35 +2,33 @@
 
 > Full static markdown export of the domain content.
 
-## Gecrawlte Seiten
+## Dokumentierte Seiten
 
-- [CW‑Soft Berlin – Kassensysteme für Gastronomie & Handel](https://cw-soft.de)
-  - Local: ./crawled_cw_soft_de/index.md
 - [CW‑Soft Berlin – Kassensysteme für Gastronomie & Handel](https://cw-soft.de/)
-  - Local: ./crawled_cw_soft_de/index.md
+  - Local: ./index.md
 - [Berlin: Kasse oder Kassensystem? - CW-Soft](https://cw-soft.de/berlin-kassen-und-kassensysteme)
-  - Local: ./crawled_cw_soft_de/berlin_kassen_und_kassensysteme.md
+  - Local: ./berlin_kassen_und_kassensysteme.md
 - [Berlin: Waren, Reservierungen, Veranstaltungen](https://cw-soft.de/warenwirtschaft-gastronomie)
-  - Local: ./crawled_cw_soft_de/warenwirtschaft_gastronomie.md
-- [Kassensystem-Service Berlin | CW-SoftPOS](https://cw-soft.de/berlin-kassen-leistungen-und-ihre-wuensche)
-  - Local: ./crawled_cw_soft_de/berlin_kassen_leistungen_und_ihre_wuensche.md
+  - Local: ./warenwirtschaft_gastronomie.md
+- [Kassensystem-Service Berlin | CW-Soft](https://cw-soft.de/berlin-kassen-leistungen-und-ihre-wuensche)
+  - Local: ./berlin_kassen_leistungen_und_ihre_wuensche.md
 - [35 Jahre Kassensysteme Berlin | CW-Soft](https://cw-soft.de/berlin-35-jahre-cw-soft-gmbh)
-  - Local: ./crawled_cw_soft_de/berlin_35_jahre_cw_soft_gmbh.md
+  - Local: ./berlin_35_jahre_cw_soft_gmbh.md
 - [Kontakt Kassensysteme Berlin | CW-Soft HogaWare GmbH](https://cw-soft.de/berliner-kontakt-der-cw-soft)
-  - Local: ./crawled_cw_soft_de/berliner_kontakt_der_cw_soft.md
+  - Local: ./berliner_kontakt_der_cw_soft.md
 - [Handhelds & Mobile Order – Sunmi & Orderman Lösungen](https://cw-soft.de/berlin-kassen-und-kassensysteme-hardware)
-  - Local: ./crawled_cw_soft_de/berlin_kassen_und_kassensysteme_hardware.md
+  - Local: ./berlin_kassen_und_kassensysteme_hardware.md
 - [Berlin: Kassensoftware für Gastro & Retail](https://cw-soft.de/digituu-pc-cash)
-  - Local: ./crawled_cw_soft_de/digituu_pc_cash.md
+  - Local: ./digituu_pc_cash.md
 - [Kontakt & Demo anfordern – CW‑Soft Kassensysteme Berlin](https://cw-soft.de/berliner-kontakt-der-cw-soft/kontakt-formular)
-  - Local: ./crawled_cw_soft_de/berliner_kontakt_der_cw_soft_kontakt_formular.md
+  - Local: ./berliner_kontakt_der_cw_soft_kontakt_formular.md
 - [CW-Soft Kassensysteme Berlin | Seiten-Übersicht](https://cw-soft.de/berliner-kontakt-der-cw-soft/webseiten-uebersicht)
-  - Local: ./crawled_cw_soft_de/berliner_kontakt_der_cw_soft_webseiten_uebersicht.md
+  - Local: ./berliner_kontakt_der_cw_soft_webseiten_uebersicht.md
 - [Berlin | Kunden-Login | der CW-Soft | Kassen Newsletter](https://cw-soft.de/berliner-kontakt-der-cw-soft/berlin-kunden-login-der-cw-soft)
-  - Local: ./crawled_cw_soft_de/berliner_kontakt_der_cw_soft_berlin_kunden_login_der_cw_soft.md
+  - Local: ./berliner_kontakt_der_cw_soft_berlin_kunden_login_der_cw_soft.md
 - [Berlin | Impressum CW-Soft Kassensysteme | Friedrichstraße](https://cw-soft.de/berliner-kontakt-der-cw-soft/berlin-impressum-der-cw-soft-friedrichstrasse-95-10117-berlin)
-  - Local: ./crawled_cw_soft_de/berliner_kontakt_der_cw_soft_berlin_impressum_der_cw_soft_friedrichstrasse_95_10117_berlin.md
+  - Local: ./berliner_kontakt_der_cw_soft_berlin_impressum_der_cw_soft_friedrichstrasse_95_10117_berlin.md
 - [Berlin | Service-Login | der CW-Soft | Außendienst](https://cw-soft.de/berliner-kontakt-der-cw-soft/berlin-service-login-der-cw-soft)
-  - Local: ./crawled_cw_soft_de/berliner_kontakt_der_cw_soft_berlin_service_login_der_cw_soft.md
+  - Local: ./berliner_kontakt_der_cw_soft_berlin_service_login_der_cw_soft.md
 - [Berlin | AGB CW-Soft Kassensysteme](https://cw-soft.de/berliner-kontakt-der-cw-soft/berlin-allgemeine-geschaeftsbedingungen-der-cw-soft)
-  - Local: ./crawled_cw_soft_de/berliner_kontakt_der_cw_soft_berlin_allgemeine_geschaeftsbedingungen_der_cw_soft.md
+  - Local: ./berliner_kontakt_der_cw_soft_berlin_allgemeine_geschaeftsbedingungen_der_cw_soft.md

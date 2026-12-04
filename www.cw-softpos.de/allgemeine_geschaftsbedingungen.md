@@ -1,4 +1,4 @@
-AGB | CW-SoftPOS Kassensystem | Berlin      [Zum Inhalt springen](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#wrap)   [ ![cw-softpos.de](https://www.cw-softpos.de/web/image/website/1/logo/cw-softpos.de?unique=5d412c1) ](https://www.cw-softpos.de/)- [ Startseite ](https://www.cw-softpos.de/)
+AGB | CW-SoftPOS Kassensystem | Berlin      [Zum Inhalt springen](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#wrap)   [ ![cw-softpos.de](https://www.cw-softpos.de/web/image/website/1/logo/cw-softpos.de?unique=04892f2) ](https://www.cw-softpos.de/)- [ Startseite ](https://www.cw-softpos.de/)
 - [ Das Konzept ](https://www.cw-softpos.de/das-konzept)
 - [ Branchen ](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen) #### handel/Retail![Einzelhandelskasse](https://www.cw-softpos.de/web/image/1318-bb737c7b/handel.webp?access_token=9e1a73c6-cc04-47a6-94df-202f7cde61c0)
     
@@ -30,18 +30,18 @@ AGB | CW-SoftPOS Kassensystem | Berlin      [Zum Inhalt springen](https://www.cw
     
      
     
-      [Kassenzubehör](https://www.cw-softpos.de/zubehoer) [Erweiterungen](https://www.cw-softpos.de/kontakt) [ERP-Lösungen](https://www.cw-softpos.de/erp) [Hotel-PMS Lösungen](https://www.cw-softpos.de/kontakt)
+      [Kassenzubehör](https://www.cw-softpos.de/zubehoer) [ERP-Lösungen](https://www.cw-softpos.de/erp)
 - [ Konfigurator ](https://www.cw-softpos.de/konfigurator2)
 - [ FAQ ](https://www.cw-softpos.de/faq)
 - [ Kontakt ](https://www.cw-softpos.de/kontakt)
 - [ AGB ](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen)
 - [ Impressum ](https://www.cw-softpos.de/impressum)
  
-- [  +49 (0) 30 429 18 82](tel:+49(0)304291882)
+- [  +49 30 4291882](tel:+49304291882)
  
  
 
-   [ ![cw-softpos.de](https://www.cw-softpos.de/web/image/website/1/logo/cw-softpos.de?unique=5d412c1) ](https://www.cw-softpos.de/)- 
+   [ ![cw-softpos.de](https://www.cw-softpos.de/web/image/website/1/logo/cw-softpos.de?unique=04892f2) ](https://www.cw-softpos.de/)- 
  
   
 
@@ -54,7 +54,7 @@ AGB | CW-SoftPOS Kassensystem | Berlin      [Zum Inhalt springen](https://www.cw
 - [ AGB ](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen)
 - [ Impressum ](https://www.cw-softpos.de/impressum)
  
-- [  +49 (0) 30 429 18 82](tel:+49(0)304291882)
+- [  +49 30 4291882](tel:+49304291882)
  
  
  
@@ -63,7 +63,7 @@ AGB | CW-SoftPOS Kassensystem | Berlin      [Zum Inhalt springen](https://www.cw
 
  
 
-   [Zusätzliche Bedingungen (AGB) für das Kassensystem CW-SoftPOS](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_33)[](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_1)[](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_2)[1) Geltungsbereich](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_34)[2) Vertragsschluss](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_35)[3) Zahlungsbedingungen, Preisangaben und Aufrechnung](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_36)[4) Entgelte](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_37)[5) Support](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_38)[6) Liefer- und Versandbedingungen, Zugang von Erklärungen](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_39)[7) Einräumung von Nutzungsrechten für digitale Inhalte](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_40)[8) Einräumung von Nutzungsrechten für Lizenzschlüssel](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_41)[9) Vertragsdauer und Vertragsbeendigung bei Abonnementverträgen](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_42)[10) Kauf von Hardware](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_43)[11) Erwerb des Produktpakets „CW-SoftPOS by CW-Soft“](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_44)[12) Mängelhaftung (Gewährleistung)](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_45)[13) Haftung](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_46)[14) Registrierung der Registrierkassen bei Finanzbehörden](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_47)[15) Startbeleg/Nullbeleg – Signatur -Datensicherung](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_48)[16) Datennutzung ](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_49)[17) Logonutzung und Markenhinweis](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_50)[18) Geheimhaltung](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_51)[19) Urheberrecht](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_52)[20) Anwendbares Recht](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_53)[21) Gerichtsstand](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_54)
+   [Zusätzliche Bedingungen (AGB) für das Kassensystem CW-SoftPOS](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_33)[](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_2)[1) Geltungsbereich](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_34)[2) Vertragsschluss](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_35)[3) Zahlungsbedingungen, Preisangaben und Aufrechnung](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_36)[4) Entgelte](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_37)[5) Support](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_38)[6) Liefer- und Versandbedingungen, Zugang von Erklärungen](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_39)[7) Einräumung von Nutzungsrechten für digitale Inhalte](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_40)[8) Einräumung von Nutzungsrechten für Lizenzschlüssel](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_41)[9) Vertragsdauer und Vertragsbeendigung bei Abonnementverträgen](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_42)[10) Kauf von Hardware](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_43)[11) Erwerb des Produktpakets „CW-SoftPOS by CW-Soft“](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_44)[12) Mängelhaftung (Gewährleistung)](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_45)[13) Haftung](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_46)[14) Registrierung der Registrierkassen bei Finanzbehörden](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_47)[15) Startbeleg/Nullbeleg – Signatur -Datensicherung](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_48)[16) Datennutzung ](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_49)[17) Logonutzung und Markenhinweis](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_50)[18) Geheimhaltung](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_51)[19) Urheberrecht](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_52)[20) Anwendbares Recht](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_53)[21) Gerichtsstand](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen#table_of_content_heading_1_54)
 
 
 
@@ -81,7 +81,7 @@ AGB | CW-SoftPOS Kassensystem | Berlin      [Zum Inhalt springen](https://www.cw
 **1) Geltungsbereich**
 ----------------------
 
-**1.1** Diese zusätzlichen Allgemeinen Geschäftsbedingungen (nachfolgend "AGB") der CW-Soft GmbH, Friedrichstraße 95, 10117 Berlin (im Weiteren CW-Soft) gelten für alle Verträge über die Lieferung von Waren und Dienstleistungen zum o.bez. Kassensystem, die ein Unternehmer (nachfolgend „Kunde“) mit der CW-Soft hinsichtlich der von der CW-Soft GmbH angebotenen Waren und Dienstleistungen abschließt. Hiermit wird der Einbeziehung von eigenen Bedingungen des Kunden widersprochen, es sei denn, es ist etwas anderes schriftlich vereinbart
+**1.1** Diese zusätzlichen Allgemeinen Geschäftsbedingungen (nachfolgend "AGB") der CW-Soft HogaWare EDV-Vertriebsgesellschaft mbH, Friedrichstraße 95, 10117 Berlin (im Weiteren CW-Soft) gelten für alle Verträge über die Lieferung von Waren und Dienstleistungen zum o.bez. Kassensystem, die ein Unternehmer (nachfolgend „Kunde“) mit der CW-Soft hinsichtlich der von der CW-Soft HogaWare EDV-Vertriebsgesellschaft mbH angebotenen Waren und Dienstleistungen abschließt. Hiermit wird der Einbeziehung von eigenen Bedingungen des Kunden widersprochen, es sei denn, es ist etwas anderes schriftlich vereinbart
 
 **1.2** Für Verträge über die Lieferung digitaler Inhalte gelten diese AGB entsprechend, sofern insoweit nicht ausdrücklich etwas Abweichendes geregelt ist.
 
@@ -393,7 +393,7 @@ Für sämtliche Rechtsbeziehungen der Parteien gilt das Recht der Bundesrepublik
 
 Handelt der Kunde als Unternehmer, juristische Person des öffentlichen Rechts oder öffentlich-rechtliches Sondervermögen mit Sitz im Hoheitsgebiet der Bundesrepublik Deutschland, ist ausschließlicher Gerichtsstand für alle Streitigkeiten aus diesem Vertrag der Geschäftssitz der CW-Soft. Die CW-Soft ist jedoch in jedem Fall berechtigt, das Gericht am Sitz des Kunden anzurufen.
 
-**CW-Soft GmbH**
+**CW-Soft HogaWare EDV-Vertriebsgesellschaft mbH**
 
 **Berlin, 01.01.2025**
 
@@ -415,15 +415,17 @@ Handelt der Kunde als Unternehmer, juristische Person des öffentlichen Rechts o
 - [Handel](https://www.cw-softpos.de/handel)
 - [Gastronomie](https://www.cw-softpos.de/gastronomie)
 - [FAQ](https://www.cw-softpos.de/faq)
+- [Bäckerei](https://www.cw-softpos.de/baeckerei)
 - [Floristik](https://www.cw-softpos.de/blumenladen)
-- [Friseure](https://www.cw-softpos.de/friseur)
+
+[Friseure](https://www.cw-softpos.de/friseur)
 
 
 
 ##### Kontakt aufnehmen
 
 - <info@cw-soft.de>
-- [+49 (0) 30 429 1882](tel://+49(0)304291882)
+- [+49 30 4291882](tel:+49304291882)
  
  
 
@@ -433,9 +435,7 @@ Handelt der Kunde als Unternehmer, juristische Person des öffentlichen Rechts o
 Friedrichstraße 95
 10117 Berlin
 
- 
 
- 
 
  
 

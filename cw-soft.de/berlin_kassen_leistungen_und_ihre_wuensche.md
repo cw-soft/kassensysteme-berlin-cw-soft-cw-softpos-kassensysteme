@@ -1,4 +1,4 @@
-Kassensystem-Service Berlin | CW-SoftPOS                           [![Logo der CW-Soft HogaWare gmbH aus Berlin mit Schriftzug Kassensysteme und mehr](https://cw-soft.de/fileadmin/template/img/neueCW/Kassensysteme_und_mehr.jpg "Kassensysteme und mehr")Logo der CW-Soft HogaWare gmbH aus Berlin mit Schriftzug Kassensysteme und mehr](https://cw-soft.de/ "Kassensysteme")
+Kassensystem-Service Berlin | CW-Soft                             [![Logo der CW-Soft HogaWare gmbH aus Berlin mit Schriftzug Kassensysteme und mehr](https://cw-soft.de/fileadmin/template/img/neueCW/Kassensysteme_und_mehr.jpg "Kassensysteme und mehr")Logo der CW-Soft HogaWare gmbH aus Berlin mit Schriftzug Kassensysteme und mehr](https://cw-soft.de/ "Kassensysteme")
 
 1. [CW‑Soft Berlin – Kassensysteme für Gastronomie &amp; Handel](https://cw-soft.de/ "CW‑Soft Berlin – Kassensysteme für Gastronomie & Handel")
 2. Leistungen
@@ -6,7 +6,7 @@ Kassensystem-Service Berlin | CW-SoftPOS                           [![Logo der C
 - [Startseite](https://cw-soft.de/ "Berlin | Startseite")
 - [Kassensysteme](https://cw-soft.de/berlin-kassen-und-kassensysteme "Berlin: Kasse oder Kassensystem? - CW-Soft")
 - [IN-House Tools](https://cw-soft.de/warenwirtschaft-gastronomie "Berlin: Waren, Reservierungen, Veranstaltungen")
-- [Leistungen](https://cw-soft.de/berlin-kassen-leistungen-und-ihre-wuensche "Kassensystem-Service Berlin | CW-SoftPOS")
+- [Leistungen](https://cw-soft.de/berlin-kassen-leistungen-und-ihre-wuensche "Kassensystem-Service Berlin | CW-Soft")
 - [Über uns](https://cw-soft.de/berlin-35-jahre-cw-soft-gmbh "35 Jahre Kassensysteme Berlin | CW-Soft")
 - [Kontakt](https://cw-soft.de/berliner-kontakt-der-cw-soft "Kontakt Kassensysteme Berlin | CW-Soft HogaWare GmbH")
 

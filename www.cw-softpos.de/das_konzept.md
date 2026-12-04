@@ -1,4 +1,4 @@
-Cloud Kassensystem CW-SoftPOS: Handel &amp; Gastro      [Zum Inhalt springen](https://www.cw-softpos.de/das-konzept#wrap)   [ ![cw-softpos.de](https://www.cw-softpos.de/web/image/website/1/logo/cw-softpos.de?unique=5d412c1) ](https://www.cw-softpos.de/)- [ Startseite ](https://www.cw-softpos.de/)
+Cloud Kassensystem CW-SoftPOS: Handel &amp; Gastro      [Zum Inhalt springen](https://www.cw-softpos.de/das-konzept#wrap)   [ ![cw-softpos.de](https://www.cw-softpos.de/web/image/website/1/logo/cw-softpos.de?unique=04892f2) ](https://www.cw-softpos.de/)- [ Startseite ](https://www.cw-softpos.de/)
 - [ Das Konzept ](https://www.cw-softpos.de/das-konzept)
 - [ Branchen ](https://www.cw-softpos.de/das-konzept) #### handel/Retail![Einzelhandelskasse](https://www.cw-softpos.de/web/image/1318-bb737c7b/handel.webp?access_token=9e1a73c6-cc04-47a6-94df-202f7cde61c0)
     
@@ -30,18 +30,18 @@ Cloud Kassensystem CW-SoftPOS: Handel &amp; Gastro      [Zum Inhalt springen](ht
     
      
     
-      [Kassenzubehör](https://www.cw-softpos.de/zubehoer) [Erweiterungen](https://www.cw-softpos.de/kontakt) [ERP-Lösungen](https://www.cw-softpos.de/erp) [Hotel-PMS Lösungen](https://www.cw-softpos.de/kontakt)
+      [Kassenzubehör](https://www.cw-softpos.de/zubehoer) [ERP-Lösungen](https://www.cw-softpos.de/erp)
 - [ Konfigurator ](https://www.cw-softpos.de/konfigurator2)
 - [ FAQ ](https://www.cw-softpos.de/faq)
 - [ Kontakt ](https://www.cw-softpos.de/kontakt)
 - [ AGB ](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen)
 - [ Impressum ](https://www.cw-softpos.de/impressum)
  
-- [  +49 (0) 30 429 18 82](tel:+49(0)304291882)
+- [  +49 30 4291882](tel:+49304291882)
  
  
 
-   [ ![cw-softpos.de](https://www.cw-softpos.de/web/image/website/1/logo/cw-softpos.de?unique=5d412c1) ](https://www.cw-softpos.de/)- 
+   [ ![cw-softpos.de](https://www.cw-softpos.de/web/image/website/1/logo/cw-softpos.de?unique=04892f2) ](https://www.cw-softpos.de/)- 
  
   
 
@@ -54,7 +54,7 @@ Cloud Kassensystem CW-SoftPOS: Handel &amp; Gastro      [Zum Inhalt springen](ht
 - [ AGB ](https://www.cw-softpos.de/allgemeine-geschaftsbedingungen)
 - [ Impressum ](https://www.cw-softpos.de/impressum)
  
-- [  +49 (0) 30 429 18 82](tel:+49(0)304291882)
+- [  +49 30 4291882](tel:+49304291882)
  
  
  
@@ -107,7 +107,7 @@ entwickelt vom genialen Chef Ingenieur **Jack Lin**
 
 
 
-  Technische Kopplung zu div. Anlagen (Waagen, Selforder, Paymentanbieter) 
+  Technische Kopplung zu div. Anlagen (Waagen, Paymentanbieter) 
 
 
 
@@ -151,7 +151,7 @@ die Cloudkasse, die auch offline funktioniert
 
 #### **Dashboard Kassenkontrolle**
 
-- Echtzeit Kassenbuch und Bargeldgeldcontroling
+- Echtzeit Kassenbuch und Bargeldcontroling
 - Multikassenführung inkl. Fiskalisierung
 - Datenexporte nach DATEV oder INHOUSE-Lösungen
 - u.v.m., z.B. Schnelle Preisänderungen für Artikel
@@ -172,7 +172,7 @@ die Cloudkasse, die auch offline funktioniert
 
 ![SUNMI D3 Pro 15" Touchkasse mit Kundenmonitor ](https://www.cw-softpos.de/web/image/1632-cb778fc6/d3pro.webp "SUNMI D3 Pro")
 
-![15" Touchkasse mit abgesetztem Kundenminitor](https://www.cw-softpos.de/web/image/1631-a1901df1/imin-swan.webp "IMIN Swan")
+![Sunmi P3 Mix - Kasse, Kartenzahlung (NFC+Chip & Pin), Drucker](https://www.cw-softpos.de/web/image/5118-648f9c88/P3Mix.webp)
 
 ![15" Touchkasse inkl. Drucker](https://www.cw-softpos.de/web/image/1633-de67571a/d3promax%2Bp2se.webp "SUNMI T3 Pro Max")
 
@@ -188,15 +188,15 @@ die Cloudkasse, die auch offline funktioniert
 ------------------
 
 - Multi-POS /mehrere Kassen pro Cloud-Account
-- Stationäre Kassen und Funkbonieren
-- div. Interfaces: SIM, KL, Payment, WLAN,
-- Bedieneroptionen (z.B. Kellnerschloss)
+- Stationäre und mobile Kassen
+- div. Interfaces: SIM, Kassenlade, Payment, WLAN,
+- Bedieneroptionen (z.B. Kellnerschloss, Kundenmonitor)
 - Komfortable Übersicht zur Kasse und Artikelverwaltung
 - Dashboard
 - Bedienerverwaltung mit Zugriffsrechten, Auswertung und Analysen
 - Produktoptionen, wie autom. Pfandbonieren und Pfandretour
-- Schnelles Payment VivaWallet u.a.
-- Rabatte, TIP, Happy-Hour
+- Schnelles Payment [Viva](https://www.viva.com/en-eu/vendor-solutions/isv-partner-directory), [Elavon](https://www.elavon.de/) u.a.
+- Rabatte, Trinkgeld, Happy-Hour
 - Zentraler Finanzbericht und für FB für die Einzel-Kasse (nach dem Tagesabschluss)
 
  
@@ -226,7 +226,7 @@ Das Dashboard
 
 Datenmanagement - Controlling - Analysen - Datenexporte
 
-Vom Büroplatz, Smartphone direkt in die Cloud, Änderungen gehen sofort oder termingesteuert in die Kasse
+Vom Büroplatz, Smartphone direkt in die Cloud, Änderungen gehen sofort in die Kasse
 
 
 
@@ -258,15 +258,17 @@ inkl. Drucker für 80mm Bonrolle | Kundenmonitor enthält das NFC-Feld für Soft
 - [Handel](https://www.cw-softpos.de/handel)
 - [Gastronomie](https://www.cw-softpos.de/gastronomie)
 - [FAQ](https://www.cw-softpos.de/faq)
+- [Bäckerei](https://www.cw-softpos.de/baeckerei)
 - [Floristik](https://www.cw-softpos.de/blumenladen)
-- [Friseure](https://www.cw-softpos.de/friseur)
+
+[Friseure](https://www.cw-softpos.de/friseur)
 
 
 
 ##### Kontakt aufnehmen
 
 - <info@cw-soft.de>
-- [+49 (0) 30 429 1882](tel://+49(0)304291882)
+- [+49 30 4291882](tel:+49304291882)
  
  
 
@@ -276,9 +278,7 @@ inkl. Drucker für 80mm Bonrolle | Kundenmonitor enthält das NFC-Feld für Soft
 Friedrichstraße 95
 10117 Berlin
 
- 
 
- 
 
  
 
