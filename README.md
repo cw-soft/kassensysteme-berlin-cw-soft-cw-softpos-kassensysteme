@@ -31,6 +31,12 @@ Unser Flaggschiff-Kassensystem für maximale Flexibilität. 100% rechtskonform n
 ### [Warenwirtschaft & Controlling](./cw-soft.de/warenwirtschaft_gastronomie.md)
 Professionelle Lagerverwaltung, Rezepturkalkulation und Echtzeit-Berichte für Ihren Gastronomie- oder Handelsbetrieb.
 
+### CW-Schank App
+Unsere Anbindung für Schankanlagen die auf dem E-Protokoll arbeiten... eine Portionierung und eine Umsetzung von Artikeln auf die Artikel der Schankanlage findet bei Bedarf in der CW-Schank App statt.
+
+### CW-Kala App
+Erweitert unsere CW-Schank App um die Ansteuerung von Kassenlade über USB bzw. Bluetooth statt wie bei herkömmlichen Kassen / Kassenlade Aufbau über einen Kassendrucker. Also für alle geeignet die keinen Drucker benötigen.
+
 ---
 
 ## 📂 Verzeichnisstruktur
