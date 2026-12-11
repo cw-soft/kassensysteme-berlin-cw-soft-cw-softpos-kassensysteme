@@ -32,7 +32,9 @@ Unser Flaggschiff-Kassensystem für maximale Flexibilität. 100% rechtskonform n
 Professionelle Lagerverwaltung, Rezepturkalkulation und Echtzeit-Berichte für Ihren Gastronomie- oder Handelsbetrieb.
 
 ### CW-Schank App ( Für Einrichtung ist der CW-Soft Support nötig )
-Unsere Anbindung für Schankanlagen die auf dem E-Protokoll arbeiten (USB / Seriell (USB-Seriell Wandler))... eine Portionierung und eine Umsetzung von Artikeln auf die Artikel der Schankanlage findet bei Bedarf in der CW-Schank App statt.
+Unsere Anbindung für Schankanlagen die auf dem E-Protokoll arbeiten (USB / Seriell (USB-Seriell Wandler))... eine Portionierung und eine Umsetzung von Artikeln der Kasse CW-SoftPOS auf die Artikel der Schankanlage findet bei Bedarf in der CW-Schank App statt.
+
+Beispiel: Was CW-Schank machen kann. Kasse 1 x 0,2 Bier = 1 x 0,2 Bier auf Schankanlage.. Es ist aber auch machbar, Kasse 1 x 0,4 Bier = 2 x 0,2 Bier auf Schankanlage. App sendet passend an Schankanlage...  
 
 ### CW-Kala App ( Für Einrichtung ist der CW-Soft Support nötig )
 Erweitert unsere CW-Schank App um die Ansteuerung von Kassenlade über USB bzw. Bluetooth statt wie bei herkömmlichen Kassen / Kassenlade Aufbau über einen Kassendrucker. Also für alle geeignet die keinen Drucker benötigen.
